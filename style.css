@@ -1,0 +1,321 @@
+/* ===========================
+   Student Management System
+   style.css
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    transition: .4s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#dateTime {
+    color: #444;
+    font-size: 18px;
+}
+
+.form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form input {
+
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: .3s;
+
+}
+
+.form input:focus {
+
+    border-color: #3498db;
+
+}
+
+.buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+button {
+
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 15px;
+    transition: .3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+}
+
+#addBtn {
+
+    background: #2ecc71;
+
+}
+
+#updateBtn {
+
+    background: #3498db;
+
+}
+
+#resetBtn {
+
+    background: #e67e22;
+
+}
+
+#darkBtn {
+
+    background: #2c3e50;
+
+}
+
+#search {
+
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
+
+#sort {
+
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+#totalStudents {
+
+    margin-bottom: 20px;
+    color: #2c3e50;
+
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+
+}
+
+table th {
+
+    background: #3498db;
+    color: white;
+    padding: 12px;
+
+}
+
+table td {
+
+    border: 1px solid #ddd;
+    padding: 10px;
+
+}
+
+table tr:nth-child(even) {
+
+    background: #f8f8f8;
+
+}
+
+table tr:hover {
+
+    background: #ecf5ff;
+
+}
+
+.editBtn {
+
+    background: #3498db;
+    padding: 8px 12px;
+    margin-right: 5px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+.deleteBtn {
+
+    background: #e74c3c;
+    padding: 8px 12px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+
+}
+
+.editBtn:hover,
+.deleteBtn:hover {
+
+    opacity: .8;
+
+}
+
+/*========================
+INVALID INPUT
+========================*/
+
+.invalid {
+
+    border: 2px solid red !important;
+    background: #ffeaea;
+
+}
+
+/*========================
+SUCCESS MESSAGE
+========================*/
+
+.success {
+
+    background: #2ecc71;
+    color: white;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/*========================
+DARK MODE
+========================*/
+
+.dark {
+
+    background: #1b1b1b;
+    color: white;
+
+}
+
+.dark .container {
+
+    background: #2d2d2d;
+    color: white;
+
+}
+
+.dark h1,
+.dark h3 {
+
+    color: white;
+
+}
+
+.dark input,
+.dark select {
+
+    background: #444;
+    color: white;
+    border: 1px solid #666;
+
+}
+
+.dark table {
+
+    color: white;
+
+}
+
+.dark table td {
+
+    border: 1px solid #555;
+
+}
+
+.dark table tr:nth-child(even) {
+
+    background: #3a3a3a;
+
+}
+
+.dark table tr:hover {
+
+    background: #555;
+
+}
+
+.dark table th {
+
+    background: #000;
+
+}
+
+/*========================
+RESPONSIVE
+========================*/
+
+@media(max-width:768px) {
+
+    .buttons {
+
+        flex-direction: column;
+
+    }
+
+    button {
+
+        width: 100%;
+
+    }
+
+    table {
+
+        font-size: 14px;
+
+    }
+
+}
